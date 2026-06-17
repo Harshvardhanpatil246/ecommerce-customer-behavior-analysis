@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# data files
+data/raw/*.csv
+data/modified_messy/*.csv
+data/cleaned/*.csv
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# VS Code
+.vscode/
+
+# Power BI cache
+*.tmp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Large datasets (optional)
+data/raw/*.csv
+
+# Logs
+*.log
+
+# MySQL exports
+*.sql.gz
+
+# Secrets
+.env
+
+# Notebook checkpoints
+**/.ipynb_checkpoints
+
+# Python build files
+build/
+dist/
+*.egg-info/

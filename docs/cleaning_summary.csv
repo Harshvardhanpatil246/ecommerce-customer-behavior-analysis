@@ -1,0 +1,8 @@
+Dataset,Issue,Action,Rows Affected
+Orders,Invalid datetime formats,Converted invalid dates to NaT using pd.to_datetime,4929
+Products,Inconsistent text formatting,Standardized category names using strip() and lower(),32951
+Payments,Missing payment values,Removed records with missing payment_value,3017
+Products,Product category name null records,Fill null rows,2233
+Products,Product metadata attributes null records,Fill null rows,"{'Total name_length blank Columns': np.int64(610), 'Total description_length blank Columns': np.int64(610), 'Total photos_qty blank Columns': np.int64(610)}"
+Orders,Duplicate records,Removed duplicate rows,496
+Orders,Duplicate order_id records,Removed duplicate rows,0
